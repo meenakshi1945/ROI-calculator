@@ -1,0 +1,4 @@
+Documentation for ROI Calculator:
+Frontend - react (creating react app or vite)
+Backend - node.js with express.js
+Database - SQLite
